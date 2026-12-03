@@ -1,0 +1,43 @@
+ body {
+        font-family: verdana, Arial, sans-serif;
+        text-align: center;
+        margin: 50px;
+    }
+
+    button {
+        margin: 10px;
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+
+    footer {
+        margin-top: 50px;
+    }
+
+    #guidContainer {
+        visibility: hidden;
+    }
+
+    #guidOutput {
+        white-space: pre-line;
+        word-break: break-all;
+    }
+
+    #options {
+        display: grid;
+        grid-template-columns: auto 80px;
+        gap: 8px 12px;
+        align-items: center;
+        justify-content: center;
+        text-align: left;
+    }
+
+    #options input {
+        padding: 4px;
+        font-size: 16px;
+    }
+
+    #error {
+        color: #c00;
+        min-height: 1em;
+    }
