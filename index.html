@@ -11,8 +11,10 @@
     <p>Creates a general random strong password. Choose how many of each character type to include.</p>
    
     
-    <button id="createBtn" onclick="createStrongPassword()">Create Password</button>
-    <label><input type="checkbox" id="bulkCheck"> Create 100 passwords</label>
+    <div id="passwordActions">
+        <button id="createBtn" onclick="createStrongPassword()">Create Password</button>
+        <label id="bulkOption"><input type="checkbox" id="bulkCheck"> Create 100 passwords</label>
+    </div>
     <div id="guidContainer">
         <p id="guidOutput"></p>
         <button onclick="copyValue()">Copy<span id="showTick"></span></button>
